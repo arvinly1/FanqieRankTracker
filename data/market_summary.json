@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-30",
-  "prev_date": "2026-11-29",
+  "date": "2026-12-01",
+  "prev_date": "2026-11-30",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,18 +11,23 @@
       "hot_types": [
         {
           "name": "",
-          "score": 417000,
+          "score": 472000,
           "new_count": 8,
-          "dropped_count": 9,
+          "dropped_count": 8,
           "read_count": 21,
-          "read_growth_total": 417000.0,
+          "read_growth_total": 472000.0,
           "active_days": 7
         }
       ],
       "hot_themes": [
         {
+          "name": "炮灰",
+          "count": 2,
+          "category_count": 1
+        },
+        {
           "name": "修仙",
-          "count": 3,
+          "count": 2,
           "category_count": 1
         }
       ]
@@ -36,18 +41,23 @@
       "hot_types": [
         {
           "name": "",
-          "score": 609000,
-          "new_count": 15,
-          "dropped_count": 16,
+          "score": 668000,
+          "new_count": 14,
+          "dropped_count": 14,
           "read_count": 42,
-          "read_growth_total": 609000.0,
+          "read_growth_total": 668000.0,
           "active_days": 14
         }
       ],
       "hot_themes": [
         {
           "name": "修仙",
-          "count": 7,
+          "count": 6,
+          "category_count": 1
+        },
+        {
+          "name": "炮灰",
+          "count": 2,
           "category_count": 1
         }
       ]
@@ -61,11 +71,11 @@
       "hot_types": [
         {
           "name": "",
-          "score": 1270000,
+          "score": 1329000,
           "new_count": 28,
-          "dropped_count": 29,
+          "dropped_count": 28,
           "read_count": 90,
-          "read_growth_total": 1270000.0,
+          "read_growth_total": 1329000.0,
           "active_days": 30
         }
       ],
@@ -73,6 +83,11 @@
         {
           "name": "修仙",
           "count": 11,
+          "category_count": 1
+        },
+        {
+          "name": "炮灰",
+          "count": 2,
           "category_count": 1
         },
         {
@@ -91,12 +106,12 @@
       "hot_types": [
         {
           "name": "",
-          "score": 6036000,
-          "new_count": 151,
+          "score": 6116000,
+          "new_count": 152,
           "dropped_count": 132,
-          "read_count": 408,
-          "read_growth_total": 6036000.0,
-          "active_days": 138
+          "read_count": 411,
+          "read_growth_total": 6116000.0,
+          "active_days": 139
         }
       ],
       "hot_themes": [
@@ -117,6 +132,11 @@
         },
         {
           "name": "空间",
+          "count": 2,
+          "category_count": 1
+        },
+        {
+          "name": "炮灰",
           "count": 2,
           "category_count": 1
         }
