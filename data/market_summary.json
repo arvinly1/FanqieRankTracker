@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-03",
-  "prev_date": "2026-12-02",
+  "date": "2026-12-04",
+  "prev_date": "2026-12-03",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,22 +11,27 @@
       "hot_types": [
         {
           "name": "",
-          "score": 456000,
-          "new_count": 5,
+          "score": 380000,
+          "new_count": 6,
           "dropped_count": 6,
-          "read_count": 21,
-          "read_growth_total": 456000.0,
+          "read_count": 20,
+          "read_growth_total": 380000.0,
           "active_days": 7
         }
       ],
       "hot_themes": [
         {
-          "name": "炮灰",
+          "name": "修仙",
           "count": 2,
           "category_count": 1
         },
         {
-          "name": "修仙",
+          "name": "系统",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "炮灰",
           "count": 1,
           "category_count": 1
         }
@@ -41,11 +46,11 @@
       "hot_types": [
         {
           "name": "",
-          "score": 727000,
-          "new_count": 13,
+          "score": 708000,
+          "new_count": 14,
           "dropped_count": 14,
-          "read_count": 42,
-          "read_growth_total": 727000.0,
+          "read_count": 41,
+          "read_growth_total": 708000.0,
           "active_days": 14
         }
       ],
@@ -59,6 +64,11 @@
           "name": "炮灰",
           "count": 2,
           "category_count": 1
+        },
+        {
+          "name": "系统",
+          "count": 1,
+          "category_count": 1
         }
       ]
     },
@@ -71,23 +81,28 @@
       "hot_types": [
         {
           "name": "",
-          "score": 1367000,
+          "score": 1371000,
           "new_count": 27,
-          "dropped_count": 28,
-          "read_count": 90,
-          "read_growth_total": 1367000.0,
+          "dropped_count": 27,
+          "read_count": 89,
+          "read_growth_total": 1371000.0,
           "active_days": 30
         }
       ],
       "hot_themes": [
         {
           "name": "修仙",
-          "count": 10,
+          "count": 11,
           "category_count": 1
         },
         {
           "name": "炮灰",
           "count": 2,
+          "category_count": 1
+        },
+        {
+          "name": "系统",
+          "count": 1,
           "category_count": 1
         }
       ]
@@ -101,28 +116,28 @@
       "hot_types": [
         {
           "name": "",
-          "score": 6226000,
-          "new_count": 152,
-          "dropped_count": 133,
-          "read_count": 417,
-          "read_growth_total": 6226000.0,
-          "active_days": 141
+          "score": 6241000,
+          "new_count": 154,
+          "dropped_count": 134,
+          "read_count": 419,
+          "read_growth_total": 6241000.0,
+          "active_days": 142
         }
       ],
       "hot_themes": [
         {
           "name": "修仙",
-          "count": 46,
+          "count": 51,
+          "category_count": 1
+        },
+        {
+          "name": "系统",
+          "count": 11,
           "category_count": 1
         },
         {
           "name": "重生",
           "count": 7,
-          "category_count": 1
-        },
-        {
-          "name": "系统",
-          "count": 6,
           "category_count": 1
         },
         {
