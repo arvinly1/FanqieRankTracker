@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-13",
-  "prev_date": "2026-12-12",
+  "date": "2026-12-14",
+  "prev_date": "2026-12-13",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,23 +11,23 @@
       "hot_types": [
         {
           "name": "",
-          "score": 309000,
-          "new_count": 11,
-          "dropped_count": 11,
+          "score": 290000,
+          "new_count": 9,
+          "dropped_count": 9,
           "read_count": 21,
-          "read_growth_total": 309000.0,
+          "read_growth_total": 290000.0,
           "active_days": 7
         }
       ],
       "hot_themes": [
         {
           "name": "修仙",
-          "count": 7,
+          "count": 6,
           "category_count": 1
         },
         {
           "name": "系统",
-          "count": 2,
+          "count": 1,
           "category_count": 1
         }
       ]
@@ -41,11 +41,11 @@
       "hot_types": [
         {
           "name": "",
-          "score": 638000,
+          "score": 619000,
           "new_count": 17,
           "dropped_count": 17,
           "read_count": 41,
-          "read_growth_total": 638000.0,
+          "read_growth_total": 619000.0,
           "active_days": 14
         }
       ],
@@ -71,11 +71,11 @@
       "hot_types": [
         {
           "name": "",
-          "score": 1258000,
-          "new_count": 33,
-          "dropped_count": 33,
+          "score": 1265000,
+          "new_count": 34,
+          "dropped_count": 35,
           "read_count": 89,
-          "read_growth_total": 1258000.0,
+          "read_growth_total": 1265000.0,
           "active_days": 30
         }
       ],
@@ -101,12 +101,12 @@
       "hot_types": [
         {
           "name": "",
-          "score": 6620000,
-          "new_count": 167,
-          "dropped_count": 147,
-          "read_count": 446,
-          "read_growth_total": 6620000.0,
-          "active_days": 151
+          "score": 6655000,
+          "new_count": 168,
+          "dropped_count": 149,
+          "read_count": 449,
+          "read_growth_total": 6655000.0,
+          "active_days": 152
         }
       ],
       "hot_themes": [
