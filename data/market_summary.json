@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "prev_date": "2026-12-14",
+  "date": "2026-12-16",
+  "prev_date": "2026-12-15",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,18 +11,18 @@
       "hot_types": [
         {
           "name": "",
-          "score": 261000,
-          "new_count": 10,
-          "dropped_count": 10,
-          "read_count": 21,
-          "read_growth_total": 261000.0,
+          "score": 224000,
+          "new_count": 9,
+          "dropped_count": 9,
+          "read_count": 18,
+          "read_growth_total": 224000.0,
           "active_days": 7
         }
       ],
       "hot_themes": [
         {
           "name": "修仙",
-          "count": 6,
+          "count": 5,
           "category_count": 1
         },
         {
@@ -46,23 +46,23 @@
       "hot_types": [
         {
           "name": "",
-          "score": 558000,
-          "new_count": 18,
-          "dropped_count": 18,
-          "read_count": 41,
-          "read_growth_total": 558000.0,
+          "score": 513000,
+          "new_count": 19,
+          "dropped_count": 20,
+          "read_count": 38,
+          "read_growth_total": 513000.0,
           "active_days": 14
         }
       ],
       "hot_themes": [
         {
           "name": "修仙",
-          "count": 10,
+          "count": 11,
           "category_count": 1
         },
         {
           "name": "系统",
-          "count": 4,
+          "count": 3,
           "category_count": 1
         },
         {
@@ -81,23 +81,23 @@
       "hot_types": [
         {
           "name": "",
-          "score": 1263000,
+          "score": 1247000,
           "new_count": 35,
-          "dropped_count": 35,
-          "read_count": 89,
-          "read_growth_total": 1263000.0,
+          "dropped_count": 36,
+          "read_count": 86,
+          "read_growth_total": 1247000.0,
           "active_days": 30
         }
       ],
       "hot_themes": [
         {
           "name": "修仙",
-          "count": 17,
+          "count": 18,
           "category_count": 1
         },
         {
           "name": "系统",
-          "count": 5,
+          "count": 4,
           "category_count": 1
         },
         {
@@ -117,22 +117,22 @@
         {
           "name": "",
           "score": 6674000,
-          "new_count": 170,
-          "dropped_count": 150,
+          "new_count": 171,
+          "dropped_count": 152,
           "read_count": 452,
           "read_growth_total": 6674000.0,
-          "active_days": 153
+          "active_days": 154
         }
       ],
       "hot_themes": [
         {
           "name": "修仙",
-          "count": 59,
+          "count": 60,
           "category_count": 1
         },
         {
           "name": "系统",
-          "count": 18,
+          "count": 17,
           "category_count": 1
         },
         {
