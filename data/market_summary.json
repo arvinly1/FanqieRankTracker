@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-24",
-  "prev_date": "2026-12-23",
+  "date": "2026-12-25",
+  "prev_date": "2026-12-24",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,27 +11,22 @@
       "hot_types": [
         {
           "name": "",
-          "score": 212000,
-          "new_count": 6,
-          "dropped_count": 5,
+          "score": 260000,
+          "new_count": 4,
+          "dropped_count": 3,
           "read_count": 21,
-          "read_growth_total": 212000.0,
+          "read_growth_total": 260000.0,
           "active_days": 7
         }
       ],
       "hot_themes": [
         {
           "name": "修仙",
-          "count": 5,
+          "count": 3,
           "category_count": 1
         },
         {
           "name": "系统",
-          "count": 1,
-          "category_count": 1
-        },
-        {
-          "name": "空间",
           "count": 1,
           "category_count": 1
         }
@@ -46,18 +41,18 @@
       "hot_types": [
         {
           "name": "",
-          "score": 400000,
-          "new_count": 14,
-          "dropped_count": 14,
+          "score": 405000,
+          "new_count": 13,
+          "dropped_count": 13,
           "read_count": 39,
-          "read_growth_total": 400000.0,
+          "read_growth_total": 405000.0,
           "active_days": 14
         }
       ],
       "hot_themes": [
         {
           "name": "修仙",
-          "count": 9,
+          "count": 8,
           "category_count": 1
         },
         {
@@ -81,18 +76,18 @@
       "hot_types": [
         {
           "name": "",
-          "score": 1248000,
-          "new_count": 35,
-          "dropped_count": 35,
+          "score": 1254000,
+          "new_count": 33,
+          "dropped_count": 33,
           "read_count": 86,
-          "read_growth_total": 1248000.0,
+          "read_growth_total": 1254000.0,
           "active_days": 30
         }
       ],
       "hot_themes": [
         {
           "name": "修仙",
-          "count": 18,
+          "count": 17,
           "category_count": 1
         },
         {
@@ -116,12 +111,12 @@
       "hot_types": [
         {
           "name": "",
-          "score": 6892000,
+          "score": 6938000,
           "new_count": 179,
           "dropped_count": 159,
-          "read_count": 476,
-          "read_growth_total": 6892000.0,
-          "active_days": 162
+          "read_count": 479,
+          "read_growth_total": 6938000.0,
+          "active_days": 163
         }
       ],
       "hot_themes": [
