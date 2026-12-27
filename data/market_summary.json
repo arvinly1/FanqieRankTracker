@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "prev_date": "2026-12-25",
+  "date": "2026-12-27",
+  "prev_date": "2026-12-26",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,11 +11,11 @@
       "hot_types": [
         {
           "name": "",
-          "score": 293000,
+          "score": 276000,
           "new_count": 3,
           "dropped_count": 3,
           "read_count": 21,
-          "read_growth_total": 293000.0,
+          "read_growth_total": 276000.0,
           "active_days": 7
         }
       ],
@@ -36,11 +36,11 @@
       "hot_types": [
         {
           "name": "",
-          "score": 385000,
+          "score": 380000,
           "new_count": 13,
           "dropped_count": 13,
           "read_count": 39,
-          "read_growth_total": 385000.0,
+          "read_growth_total": 380000.0,
           "active_days": 14
         }
       ],
@@ -71,11 +71,11 @@
       "hot_types": [
         {
           "name": "",
-          "score": 1202000,
-          "new_count": 33,
-          "dropped_count": 33,
+          "score": 1139000,
+          "new_count": 32,
+          "dropped_count": 32,
           "read_count": 86,
-          "read_growth_total": 1202000.0,
+          "read_growth_total": 1139000.0,
           "active_days": 30
         }
       ],
@@ -106,12 +106,12 @@
       "hot_types": [
         {
           "name": "",
-          "score": 6972000,
+          "score": 7000000,
           "new_count": 180,
           "dropped_count": 160,
-          "read_count": 482,
-          "read_growth_total": 6972000.0,
-          "active_days": 164
+          "read_count": 485,
+          "read_growth_total": 7000000.0,
+          "active_days": 165
         }
       ],
       "hot_themes": [
