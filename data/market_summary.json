@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-27",
-  "prev_date": "2026-12-26",
+  "date": "2026-12-28",
+  "prev_date": "2026-12-27",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,18 +11,23 @@
       "hot_types": [
         {
           "name": "",
-          "score": 276000,
-          "new_count": 3,
-          "dropped_count": 3,
+          "score": 247000,
+          "new_count": 4,
+          "dropped_count": 4,
           "read_count": 21,
-          "read_growth_total": 276000.0,
+          "read_growth_total": 247000.0,
           "active_days": 7
         }
       ],
       "hot_themes": [
         {
           "name": "修仙",
-          "count": 2,
+          "count": 3,
+          "category_count": 1
+        },
+        {
+          "name": "星际",
+          "count": 1,
           "category_count": 1
         }
       ]
@@ -36,28 +41,33 @@
       "hot_types": [
         {
           "name": "",
-          "score": 380000,
+          "score": 361000,
           "new_count": 13,
-          "dropped_count": 13,
+          "dropped_count": 12,
           "read_count": 39,
-          "read_growth_total": 380000.0,
+          "read_growth_total": 361000.0,
           "active_days": 14
         }
       ],
       "hot_themes": [
         {
           "name": "修仙",
-          "count": 8,
-          "category_count": 1
-        },
-        {
-          "name": "系统",
-          "count": 2,
+          "count": 9,
           "category_count": 1
         },
         {
           "name": "空间",
           "count": 2,
+          "category_count": 1
+        },
+        {
+          "name": "系统",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "星际",
+          "count": 1,
           "category_count": 1
         }
       ]
@@ -71,28 +81,33 @@
       "hot_types": [
         {
           "name": "",
-          "score": 1139000,
-          "new_count": 32,
-          "dropped_count": 32,
+          "score": 1096000,
+          "new_count": 33,
+          "dropped_count": 33,
           "read_count": 86,
-          "read_growth_total": 1139000.0,
+          "read_growth_total": 1096000.0,
           "active_days": 30
         }
       ],
       "hot_themes": [
         {
           "name": "修仙",
-          "count": 18,
+          "count": 19,
           "category_count": 1
         },
         {
           "name": "系统",
-          "count": 6,
+          "count": 4,
           "category_count": 1
         },
         {
           "name": "空间",
           "count": 2,
+          "category_count": 1
+        },
+        {
+          "name": "星际",
+          "count": 1,
           "category_count": 1
         }
       ]
@@ -106,27 +121,32 @@
       "hot_types": [
         {
           "name": "",
-          "score": 7000000,
-          "new_count": 180,
-          "dropped_count": 160,
-          "read_count": 485,
-          "read_growth_total": 7000000.0,
-          "active_days": 165
+          "score": 7016000,
+          "new_count": 181,
+          "dropped_count": 161,
+          "read_count": 488,
+          "read_growth_total": 7016000.0,
+          "active_days": 166
         }
       ],
       "hot_themes": [
         {
           "name": "修仙",
-          "count": 69,
+          "count": 74,
           "category_count": 1
         },
         {
           "name": "系统",
-          "count": 20,
+          "count": 18,
           "category_count": 1
         },
         {
           "name": "重生",
+          "count": 5,
+          "category_count": 1
+        },
+        {
+          "name": "星际",
           "count": 5,
           "category_count": 1
         },
