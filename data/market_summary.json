@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-28",
-  "prev_date": "2026-12-27",
+  "date": "2026-12-29",
+  "prev_date": "2026-12-28",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,18 +11,23 @@
       "hot_types": [
         {
           "name": "",
-          "score": 247000,
-          "new_count": 4,
-          "dropped_count": 4,
+          "score": 220000,
+          "new_count": 5,
+          "dropped_count": 5,
           "read_count": 21,
-          "read_growth_total": 247000.0,
+          "read_growth_total": 220000.0,
           "active_days": 7
         }
       ],
       "hot_themes": [
         {
           "name": "修仙",
-          "count": 3,
+          "count": 4,
+          "category_count": 1
+        },
+        {
+          "name": "种田",
+          "count": 1,
           "category_count": 1
         },
         {
@@ -42,7 +47,7 @@
         {
           "name": "",
           "score": 361000,
-          "new_count": 13,
+          "new_count": 12,
           "dropped_count": 12,
           "read_count": 39,
           "read_growth_total": 361000.0,
@@ -56,12 +61,17 @@
           "category_count": 1
         },
         {
-          "name": "空间",
-          "count": 2,
+          "name": "系统",
+          "count": 1,
           "category_count": 1
         },
         {
-          "name": "系统",
+          "name": "空间",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "种田",
           "count": 1,
           "category_count": 1
         },
@@ -81,11 +91,11 @@
       "hot_types": [
         {
           "name": "",
-          "score": 1096000,
-          "new_count": 33,
-          "dropped_count": 33,
+          "score": 1053000,
+          "new_count": 32,
+          "dropped_count": 32,
           "read_count": 86,
-          "read_growth_total": 1096000.0,
+          "read_growth_total": 1053000.0,
           "active_days": 30
         }
       ],
@@ -106,6 +116,11 @@
           "category_count": 1
         },
         {
+          "name": "种田",
+          "count": 1,
+          "category_count": 1
+        },
+        {
           "name": "星际",
           "count": 1,
           "category_count": 1
@@ -121,18 +136,18 @@
       "hot_types": [
         {
           "name": "",
-          "score": 7016000,
-          "new_count": 181,
-          "dropped_count": 161,
-          "read_count": 488,
-          "read_growth_total": 7016000.0,
-          "active_days": 166
+          "score": 7035000,
+          "new_count": 182,
+          "dropped_count": 162,
+          "read_count": 491,
+          "read_growth_total": 7035000.0,
+          "active_days": 167
         }
       ],
       "hot_themes": [
         {
           "name": "修仙",
-          "count": 74,
+          "count": 75,
           "category_count": 1
         },
         {
@@ -152,6 +167,11 @@
         },
         {
           "name": "空间",
+          "count": 4,
+          "category_count": 1
+        },
+        {
+          "name": "种田",
           "count": 4,
           "category_count": 1
         }
